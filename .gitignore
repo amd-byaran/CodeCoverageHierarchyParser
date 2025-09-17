@@ -1,0 +1,42 @@
+# Build artifacts
+*.obj
+*.exe
+*.dll
+*.lib
+*.exp
+*.pdb
+*.ilk
+
+# Visual Studio files
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+.vs/
+bin/
+obj/
+
+# .NET build output
+**/bin/
+**/obj/
+*.user
+
+# Compiled executables (keep source, exclude compiled)
+instance_finder.exe
+unit_tests.exe
+performance_tests.exe
+debug_hierarchy.exe
+
+# Temporary files
+*.tmp
+*.temp
+
+# IDE files
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+Thumbs.db
+.DS_Store
